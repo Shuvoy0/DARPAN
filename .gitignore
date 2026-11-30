@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.env
+*.env.local
+__pycache__/
+*.pyc
+.venv/
+backend/darpan.db
+storage/*
+!storage/.gitkeep
+.pytest_cache/
+playwright-report/
+test-results/
+.DS_Store
